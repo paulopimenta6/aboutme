@@ -1,0 +1,18 @@
+# Cópias locais das fotos com os metadados da câmera
+/.originais/
+
+# Arquivos locais de configuração e credenciais
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
+
+# Histórico e sessão do R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Arquivos gerados pelo sistema
+.DS_Store
+Thumbs.db
